@@ -1,0 +1,50 @@
+{
+  "item": {
+    "id": "rikka_gba",
+    "restype": "canopus",
+    "name": "GBA 模拟器（小米手环 9 Pro）",
+    "description": "- GBA 卡带直读，RAM 进 JIT、可串 65 块\n- 按键配色 / 布局可改，震动可选\n- 存档独立落盘，覆盖安装保留设置\n- 只读 9 Pro（3.1.190）\n\n仅供小米手环 9 Pro（中国大陆版）3.1.190 使用，其他机型/固件无法加载。安装后需在 Canopus 管理器里 Run 激活并重启。",
+    "preview": [
+      "media/preview-1.png",
+      "media/preview-2.png",
+      "media/preview-3.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "Rikkaqwq",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "icon": "github-logo",
+      "title": "问题反馈",
+      "url": "https://github.com/Rikkaqwq"
+    }
+  ],
+  "downloads": {
+    "xmb9pro": {
+      "version": "0.17.4",
+      "file_name": "downloads/gba-0.17.4-norom-9pro.canopus",
+      "versionCode": 174,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-9-pro-3.1.190"
+        ]
+      },
+      "updatelogs": [
+        {
+          "version": "0.17.4",
+          "content": "v0.17.4\n- 免费发布版"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
